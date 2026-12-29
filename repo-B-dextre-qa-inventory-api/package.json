@@ -1,0 +1,11 @@
+{
+  "name": "dextre-qa-inventory-api",
+  "version": "1.0.0",
+  "description": "QA fixture for Dextre US-1 (repo B). Pins different lodash and express versions from repo A on purpose.",
+  "main": "src/server.js",
+  "scripts": { "start": "node src/server.js" },
+  "dependencies": {
+    "express": "4.21.2",
+    "lodash": "4.17.21"
+  }
+}
